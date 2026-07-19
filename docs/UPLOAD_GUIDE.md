@@ -32,11 +32,11 @@ git add *.md *.txt 2>$null
 git status
 git commit -m "Initial release: My Browser 1.2.0"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/My-Browser.git
+git remote add origin https://github.com/joey00186/My-Browser.git
 git push -u origin main
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username.
+(GitHub owner: **joey00186**)
 
 ### 3) Publish the installer as a Release
 1. GitHub repo → **Releases** → **Create a new release**  
@@ -50,7 +50,7 @@ Replace `YOUR_USERNAME` with your GitHub username.
 Share this link style:
 
 ```text
-https://github.com/YOUR_USERNAME/My-Browser/releases/latest
+https://github.com/joey00186/My-Browser/releases/latest
 ```
 
 ---

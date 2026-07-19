@@ -9,7 +9,7 @@ A lightweight multi-tab desktop web browser for **Windows**.
 - Optional usage analytics (opens / sites / clicks → local files + webhook)
 - Real Windows installer (Start Menu, Desktop shortcut, Uninstall)
 
-**Download for Windows:** see [Releases](../../releases) for **`MyBrowserSetup.exe`**.
+**Download for Windows:** see [Releases](https://github.com/joey00186/My-Browser/releases) for **`MyBrowserSetup.exe`**.
 
 ---
 
