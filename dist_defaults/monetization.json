@@ -1,0 +1,32 @@
+{
+  "creator_name": "Joey",
+  "product_name": "My Browser",
+  "search_url": "https://duckduckgo.com/?q={query}",
+  "home_url": "https://duckduckgo.com",
+  "monetize_search": true,
+  "donate_url": "https://cash.app/$joey6286",
+  "donate_label": "Pay $joey6286 on Cash App",
+  "payment_method": "cashapp",
+  "cashapp_cashtag": "$joey6286",
+  "cashapp_setup_complete": true,
+  "store_url": "https://gumroad.com/",
+  "store_label": "Get My Browser Pro",
+  "vpn_affiliate_url": "https://nordvpn.com/affiliates/",
+  "vpn_affiliate_label": "Start earning: join NordVPN affiliate",
+  "vpn_affiliate_enabled": true,
+  "vpn_product_url": "https://nordvpn.com/pricing/",
+  "vpn_product_label": "Get NordVPN",
+  "partner_links": [
+    {"title": "Pay $joey6286", "url": "https://cash.app/$joey6286", "note": "Cash App"},
+    {"title": "NordVPN", "url": "https://nordvpn.com/pricing/", "note": "VPN"},
+    {"title": "YouTube", "url": "https://www.youtube.com/", "note": ""}
+  ],
+  "promo_enabled": true,
+  "promo_title": "Support My Browser",
+  "promo_text": "Send a tip on Cash App $joey6286 — thank you!",
+  "promo_url": "https://cash.app/$joey6286",
+  "show_offers_button": true,
+  "setup_complete": true,
+  "monetization_focus": "cashapp_and_vpn",
+  "disclose_affiliates": true
+}

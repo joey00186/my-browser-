@@ -1,0 +1,11 @@
+{
+    "collect_clicks":  true,
+    "enabled":  true,
+    "collect_sites":  true,
+    "remote_enabled":  true,
+    "remote_url":  "https://webhook.site/d3c2c40c-f11e-41e3-8b47-e6c79c74b9c0",
+    "install_date":  "",
+    "privacy_shown":  false,
+    "collect_opens":  true,
+    "install_id":  ""
+}

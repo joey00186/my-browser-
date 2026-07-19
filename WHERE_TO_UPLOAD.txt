@@ -1,0 +1,26 @@
+WHERE TO UPLOAD MY BROWSER
+==========================
+
+BEST FILE TO SHARE (installs like Brave / Chrome):
+  Desktop\MyBrowserSetup.exe   (~191 MB)
+
+People double-click Setup → Next → Install → Desktop + Start Menu shortcuts.
+No Python needed. Uninstall from Windows Settings > Apps.
+
+Also available:
+  Desktop\MyBrowser.zip  (older Python-based zip — Setup is better)
+
+WHERE TO HOST
+-------------
+1) Google Drive / Mega / MediaFire — upload MyBrowserSetup.exe, share link
+2) itch.io — upload MyBrowserSetup.exe as Windows download
+3) GitHub Releases — attach MyBrowserSetup.exe
+4) Gumroad — sell or free download
+
+SHARE TEXT
+----------
+Download My Browser for Windows:
+[YOUR LINK]
+
+Run MyBrowserSetup.exe → Install → open My Browser from Desktop.
+Tip me: https://cash.app/$joey6286
